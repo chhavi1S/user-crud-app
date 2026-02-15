@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "fa60",
+      "firstName": "Nipurnika",
+      "lastName": "sharma",
+      "phone": "09667182192",
+      "email": "nipurnikasharmaa@gmail.com"
+    },
+    {
+      "id": "26d6",
+      "firstName": "abc",
+      "lastName": "rt",
+      "phone": "09667182192",
+      "email": "nipurnikasharmaa@gmail.com"
+    }
+  ]
+}
